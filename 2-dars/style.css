@@ -1,0 +1,22 @@
+body{
+    background-color: darkblue;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.keypress{
+    display: flex;
+    justify-content: center;
+    color: white;
+
+}
+.key{
+    width: 130px;
+    border: 1px solid gray;
+    text-align: center;
+    gap: 20px;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
